@@ -14,6 +14,8 @@ from agent.email_sender   import send_outreach
 from agent.hubspot_writer import create_contact, mark_meeting_booked
 from agent.calendar       import get_available_slots, book_discovery_call
 
+import utils.transport
+import utils.session
 client = anthropic.Anthropic()
 
 SYNTHETIC_PROSPECT["email"] = "rahelsamson953@gmail.com"
